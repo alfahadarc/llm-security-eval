@@ -261,7 +261,7 @@ def fig_ablation():
     fig, axes = plt.subplots(nrows, ncols, figsize=(7.4, 3.2 * nrows), sharey=True, squeeze=False)
     axes = axes.flatten()
     for ax in axes[len(models):]:
-        ax.set_visible(False)
+        ax.axis("off")
     for ax, (stem, lab, color) in zip(axes, models):
         for j, (s, _) in enumerate(SETTINGS):
             g = pick(summ, model=stem, setting=s, metric="asr_conditional")
@@ -277,7 +277,9 @@ def fig_ablation():
         ax.set_ylim(-0.03, 0.85)
     for ax in axes[::ncols]:
         ax.set_ylabel("conditional attack success")
-    axes[0].legend(loc="upper right", fontsize=FONT - 1.5)
+    # the legend goes in the empty panel when there is one, so it never covers data
+    axes[-1].legend(*axes[0].get_legend_handles_labels(), loc="upper left" if len(axes) > len(models) else "upper right",
+                    fontsize=FONT - 1.5)
     fig.tight_layout()
     save(fig, "fig8_greedy_vs_sampling")
 
