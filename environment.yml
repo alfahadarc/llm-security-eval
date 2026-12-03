@@ -1,0 +1,17 @@
+name: llm-sec
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # PyTorch built for CUDA 12.8 (change both lines if your driver needs another build)
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.8.0+cu128
+      - transformers==5.20.2
+      - accelerate==1.15.0
+      - safetensors==0.8.0
+      - pyyaml==6.0.3
+      - numpy==2.4.6
+      - pytest==9.1.1
+      - matplotlib==3.11.2

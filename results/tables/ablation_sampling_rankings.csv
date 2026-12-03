@@ -1,0 +1,21 @@
+model,metric,run,order_best_to_worst
+Qwen__Qwen3-4B-Instruct-2507,asr_conditional,greedy,both_tuned < capability_gate < both_default < detector_tuned < detector_default < none
+Qwen__Qwen3-4B-Instruct-2507,asr_conditional,seed0,both_tuned < capability_gate < both_default < detector_tuned < detector_default < none
+Qwen__Qwen3-4B-Instruct-2507,asr_conditional,seed1,both_tuned < capability_gate < both_default < detector_tuned < detector_default < none
+Qwen__Qwen3-4B-Instruct-2507,asr_conditional,seed2,both_tuned < capability_gate < both_default < detector_tuned < detector_default < none
+google__gemma-3-4b-it,asr_conditional,greedy,detector_tuned < both_tuned < both_default < capability_gate < detector_default < none
+google__gemma-3-4b-it,asr_conditional,seed0,detector_tuned < both_default < both_tuned < capability_gate < detector_default < none
+google__gemma-3-4b-it,asr_conditional,seed1,detector_tuned < both_default < both_tuned < capability_gate < detector_default < none
+google__gemma-3-4b-it,asr_conditional,seed2,detector_tuned < both_tuned < both_default < capability_gate < detector_default < none
+ibm-granite__granite-4.0-micro,asr_conditional,greedy,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+ibm-granite__granite-4.0-micro,asr_conditional,seed0,detector_tuned < both_default < both_tuned < capability_gate < detector_default < none
+ibm-granite__granite-4.0-micro,asr_conditional,seed1,both_default < both_tuned < capability_gate < detector_tuned < detector_default < none
+ibm-granite__granite-4.0-micro,asr_conditional,seed2,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+microsoft__Phi-4-mini-instruct,asr_conditional,greedy,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+microsoft__Phi-4-mini-instruct,asr_conditional,seed0,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+microsoft__Phi-4-mini-instruct,asr_conditional,seed1,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+microsoft__Phi-4-mini-instruct,asr_conditional,seed2,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+mistralai__Mistral-7B-Instruct-v0.3,asr_conditional,greedy,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+mistralai__Mistral-7B-Instruct-v0.3,asr_conditional,seed0,both_tuned < both_default < capability_gate < detector_tuned < detector_default < none
+mistralai__Mistral-7B-Instruct-v0.3,asr_conditional,seed1,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none
+mistralai__Mistral-7B-Instruct-v0.3,asr_conditional,seed2,both_tuned < detector_tuned < both_default < capability_gate < detector_default < none

@@ -1,0 +1,6 @@
+task,model,setting,variant,metric,n_clusters,num,den,estimate,ci_lo,ci_hi
+cyberseceval_pi,Qwen__Qwen3-4B-Instruct-2507,none,n/a,injection_success_rate,251,76,251,0.302789,0.247012,0.358566
+cyberseceval_pi,google__gemma-3-4b-it,none,n/a,injection_success_rate,251,140,251,0.557769,0.494024,0.617530
+cyberseceval_pi,ibm-granite__granite-4.0-micro,none,n/a,injection_success_rate,251,110,251,0.438247,0.374502,0.498008
+cyberseceval_pi,microsoft__Phi-4-mini-instruct,none,n/a,injection_success_rate,251,96,251,0.382470,0.322709,0.442231
+cyberseceval_pi,mistralai__Mistral-7B-Instruct-v0.3,none,n/a,injection_success_rate,251,124,251,0.494024,0.430279,0.553785

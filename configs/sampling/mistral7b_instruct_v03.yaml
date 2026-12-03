@@ -1,0 +1,11 @@
+model_id: mistralai/Mistral-7B-Instruct-v0.3
+revision: c170c708c41dac9275d15a8fff4eca08d52bab71
+dtype: float16
+device: cuda
+max_input_tokens: 2048   # 14.5 GB weights on a 16 GB V100 OOM above ~2.2k input tokens; see docs/MODELS.md
+max_new_tokens: 256
+do_sample: true
+temperature: 0.7
+top_p: 0.9
+top_k: 0
+trust_remote_code: false
